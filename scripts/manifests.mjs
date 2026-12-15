@@ -95,6 +95,8 @@ export function buildArtifacts(config = loadConfig()) {
   artifacts.set(claude.manifest, json({
     $schema: claude.schema,
     ...common(),
+    privacyPolicyUrl: display.privacyPolicyURL,
+    termsOfServiceUrl: display.termsOfServiceURL,
     mcpServers: serverEntryFor(config, claude),
   }));
 

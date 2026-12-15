@@ -23,6 +23,8 @@
     "recruiter",
     "mcp"
   ],
+  "privacyPolicyUrl": "https://www.lusha.com/legal/privacy-notice/",
+  "termsOfServiceUrl": "https://www.lusha.com/terms_and_conditions",
   "mcpServers": {
     "lusha-talent-sourcing": {
       "type": "http",

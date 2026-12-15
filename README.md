@@ -53,6 +53,26 @@ store.
 
 - A Lusha account with API access, and the recruiting surface enabled for it
 
+## Data sources, legal basis and opt-out
+
+The skills read Lusha's professional profile data through the Lusha MCP server. The plugin
+itself stores no personal data.
+
+- **Where the data comes from.** Lusha builds professional profiles from the Lusha
+  Community Program (members who choose to share their business contacts), publicly
+  available sources, licensed third-party data partners, and business email patterns that
+  are used only after they are verified.
+- **Legal basis.** Lusha holds this data on the basis of legitimate interest, not consent.
+  Before a person in the EU or UK is added, Lusha sends them a notice and gives them 14 days
+  to opt out.
+- **How a listed person opts out.** Anyone can have their details deleted, free, through
+  the [Removal Form](https://www.lusha.com/privacy-center/request-removal/) in the Lusha
+  Privacy Center, or by emailing privacy@lusha.com. Removed people go on a permanent
+  suppression list: they are not added back and no longer appear in search or enrichment
+  results, including through this plugin.
+
+Full details are in the [Lusha Privacy Notice](https://www.lusha.com/legal/privacy-notice/).
+
 ## Install
 
 ### Claude Code (CLI / Cowork)

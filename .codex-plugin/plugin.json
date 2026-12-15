@@ -35,8 +35,8 @@
       "Read"
     ],
     "websiteURL": "https://www.lusha.com",
-    "privacyPolicyURL": "https://www.lusha.com/privacy",
-    "termsOfServiceURL": "https://www.lusha.com/terms-and-conditions",
+    "privacyPolicyURL": "https://www.lusha.com/legal/privacy-notice/",
+    "termsOfServiceURL": "https://www.lusha.com/terms_and_conditions",
     "defaultPrompt": [
       "I need to hire a senior backend engineer in Berlin",
       "What has changed on my Berlin pipeline since July?",
